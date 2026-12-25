@@ -31,7 +31,7 @@ in the plugin's settings.
 ## Install
 
 ```sh
-orca plugin install mtsakharov/piu-orca
+orca plugin install piu-sh/piu-orca
 ```
 
 Orca shows what the plugin asks for and the command to approve it. The plugin runs its own code
@@ -93,7 +93,7 @@ orca plugin dev watch .          # loads this folder into Orca and reloads on sa
 компьютере.
 
 ```sh
-orca plugin install mtsakharov/piu-orca
+orca plugin install piu-sh/piu-orca
 ```
 
 Язык панели — тот, что выбран в Piu Desktop; его можно сменить в настройках плагина.
